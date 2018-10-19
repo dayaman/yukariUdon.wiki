@@ -14,6 +14,7 @@
 - CSS
 - DB
   - PostgreSQL
+- Apache
 - Server
   - CentOS 7(自宅に設置)
 
@@ -37,5 +38,4 @@ Blog
 |uid|string|foreign key|
 |title|string|not null|
 |text|text|not null|
-
 
