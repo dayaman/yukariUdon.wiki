@@ -31,7 +31,7 @@ Blog
 |Column|Type|Other|
 |----|----|----|
 |id|int|primary key|
-|uid|string|not null|
+|uid|string|foreign key|
 |title|string|not null|
 |text|text|not null|
 
