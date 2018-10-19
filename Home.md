@@ -18,18 +18,20 @@
 ## 設計
 ### モデル
 User  
-|Column|Type|Other|
-|----|----|----|
-|uid|string|primary key|
-|name|string|not null|
-|type|string|役職|
-|image_url|string||
+
+|Column|Type|Other|  
+|----|----|----|  
+|uid|string|primary key|  
+|name|string|not null|  
+|type|string|役職|  
+|image_url|string| |  
 
 Blog  
+
 |Column|Type|Other|
 |----|----|----|
 |id|int|primary key|
-|uid|string|foreign key|
+|uid|string|not null|
 |title|string|not null|
 |text|text|not null|
 
