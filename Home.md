@@ -17,17 +17,17 @@
 
 ## 設計
 ### モデル
-User
+User  
 |Column|Type|Other|
-|---|---|---|
+|----|----|----|
 |uid|string|primary key|
 |name|string|not null|
 |type|string|役職|
 |image_url|string||
 
-Blog
+Blog  
 |Column|Type|Other|
-|---|---|---|
+|----|----|----|
 |id|int|primary key|
 |uid|string|foreign key|
 |title|string|not null|
