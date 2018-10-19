@@ -9,6 +9,8 @@
 ## 仕様技術
 - Python3
 - Flask
+- HTML
+- CSS
 - DB
   - PostgreSQL
 - Server
